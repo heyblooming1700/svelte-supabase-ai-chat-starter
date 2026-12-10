@@ -3,7 +3,7 @@
 A mobile-first AI character chat boilerplate built with **Vite + Svelte**, **Supabase**, and **Cloudflare Pages**. Skip repetitive setup for authentication, database RLS policies, and serverless Gemini API proxying—launch your own AI character chat web app right away.
 
 🚀 **Live Demos:** **[Basic Live Sandbox](https://svelte-mobile-app-basic.pages.dev/)** | **[Pro Live Sandbox](https://svelte-mobile-app-pro.pages.dev/)**  
-📦 **Get the Code:** **[Get Basic ($19 — Unlimited Projects)]([여기에_Basic_구매링크])** | **[Get Pro (Early Bird Discount)]([여기에_Pro_구매링크])**
+📦 **Get the Code:** **[Get Basic ($19 — Unlimited Projects)]([blooming507.gumroad.com/l/bloomingchat-basic])** | **[Get Pro (Early Bird Discount)]([blooming507.gumroad.com/l/bloomingchat])**
 
 ---
 
